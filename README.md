@@ -36,3 +36,44 @@ Copy sample.json and edit its values, then run `python3 app.py your-input.json`.
   "training_size": 4
 }
 ```
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["LabelBudget"]
+    root --> n0["app.py: Application entrypoint"]
+    root --> n1["sample.json: Structured JSON data / confi"]
+    root --> n2["test_project.py: Automated test module"]
+    root --> tests["Tests & Verification"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `LabelBudget` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 5 |
+| **Primary Languages** | Python (2) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.py` | File | 1 | Application entrypoint |
+| `README.md` | File | 1 | Project documentation |
+| `sample.json` | File | 1 | Structured JSON data / config |
+| `test_project.py` | File | 1 | Automated test module |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Run tests** | `python3 -m unittest discover -p 'test*.py'` |
